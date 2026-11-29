@@ -1,0 +1,10 @@
+# Static site: plain HTML + vendored JS libraries, no framework or build step.
+[build]
+  publish = "datea/data_analyzer"
+  command = ""
+
+# The app's page is Data.html (there is no index.html), so serve it at the site root.
+[[redirects]]
+  from = "/"
+  to = "/Data.html"
+  status = 200
